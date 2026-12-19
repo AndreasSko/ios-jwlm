@@ -16,7 +16,7 @@
 "onboarding.2.proTip.third" = "You can also use iCloud, Dropbox, etc. to import backups from other devices";
 
 "onboarding.3.first" = "Decide if conflicts should be solved automatically";
-"onboarding.3.second" = "You can learn more about that later and skip it for now.";
+"onboarding.3.second" = "Both backups are combined into a new backup. If entries conflict, ← keeps the left version and → keeps the right.";
 "onboarding.3.third" = "..and start merging be pressing";
 
 "onboarding.4.first" = "Library Merger checks for conflicting entries";
