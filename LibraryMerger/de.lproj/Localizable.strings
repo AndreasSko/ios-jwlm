@@ -91,7 +91,7 @@
 "onboarding.2.proTip.third" = "Du kannst auch iCloud, Dropbox etc. nutzen, um Backups von anderen Geräten zu importieren";
 
 "onboarding.3.first" = "Entscheide, ob Konflikte automatisch gelöst werden sollen";
-"onboarding.3.second" = "Darüber kannst du später mehr erfahren. Ignoriere es einfach fürs Erste.";
+"onboarding.3.second" = "Aus beiden Backups entsteht ein neues Backup. Bei einem Konflikt behält ← die linke Version, → die rechte.";
 "onboarding.3.third" = "..und leg los durch klicken von";
 
 "onboarding.4.first" = "Der Library Merger prüft, ob Einträge kollidieren";
